@@ -2,7 +2,7 @@
    Portfolio starter – edit the CONFIG block below first!
    ===================================================== */
 const CONFIG = {
-  name: "Julfikhsan",
+name: "Julfikhsan",
   username: "julfikhsan",            // your GitHub username
   repo: "dummy-website.github.io",      // repository name (user site)
   bio: "I am a Web Design Fundamentals student. This site is written in plain HTML, CSS and JavaScript, and it is hosted for free on GitHub Pages.",
